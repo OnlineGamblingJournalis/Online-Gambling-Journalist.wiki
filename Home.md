@@ -44,4 +44,4 @@ LIVESCORE88 as the best online gambling site in Indonesia has collaborated with 
 19. ICONIC GAMING
 
 The 19 list of online slot game providers above is a list of the best online slot game provider sites that are very popular that have very good game quality to be able to give you big online slot jackpot wins. Register yourself as one of the players from the best online gambling site in Indonesia LIVESCORE88. To be able to play on the trusted LIVESCORE88 online gambling site, you can directly click the link below:
-![REGIST NOW](https://kucingkecil.com/wp-content/uploads/2022/01/regist-now.jpg)
+[REGIST NOW](https://139.162.4.222/register?ref=XTTEma3)
