@@ -1,5 +1,4 @@
 # Welcome to the Trusted Online Gambling Journalist Site
-![Welcome to the Trusted Online Gambling Journalist Site](https://photos.google.com/photo/AF1QipM5J95RUoWv9rS8k_zEtjMTd9-uR7WkoDffWJGo)
 Welcome to this [Online Gambling Journalist](https://github.com/OnlineGamblingJournalis/Online-Gambling-Journalist/wiki), we will share various information about the world of online gambling which is currently popular and in great demand by people in the world. This type of online gambling game has grown very quickly and is in great demand by many people around the world. Online gambling games are games that can give you a lot of real money advantages in each game. This is one of the reasons why there are more and more enthusiasts in this online gambling game.
 
 Many [online gambling](http://97.74.83.11/) game sites have spread all over the world, with various types of online gambling menus and popular online gambling providers that have been provided on every online gambling site around the world.
